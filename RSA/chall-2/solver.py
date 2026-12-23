@@ -58,5 +58,3 @@ d = pow(e2, -1, phi_n)
 m = pow(c, d, n)
 
 print("m =", long_to_bytes(m))
-
-# PETIR{1c209b0573b52732fb14787b2dd7db9e5e46feb5947fe21924c4dc7320f00f85}
