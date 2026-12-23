@@ -1,0 +1,13 @@
+services:
+  e-kpt:
+    build: .
+    image: e-kpt
+    restart: unless-stopped
+    ports:
+      - "2026:2026"
+    mem_limit: 256m
+    cpus: 0.5
+    pids_limit: 128
+    read_only: true
+    ulimits:
+      core: 0

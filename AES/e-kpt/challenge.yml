@@ -1,0 +1,33 @@
+name: "E-KPT"
+category: Cryptography
+description: |-
+    Buat apa digital kalau masih perlu fotocopy.
+
+    <i>Author: kavakoss</i>
+
+####### DON'T CHANGE #######
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 10
+    minimum: 100
+####### DON'T CHANGE #######
+
+connection_info: nc 18.142.213.62 2026
+
+flags:
+  - NCW26{REDACTED}
+
+files:
+  - dist/chall.py
+
+hints:
+  - Mess with a token and send it to menu 3. Only two possible replies, why?
+  - Look up padding oracle attack.
+  - You don't need the key. Tweak the previous block one byte at a time.
+
+# Wave : 1
+state: visible
+
+version: "0.1"
