@@ -1,1 +1,1 @@
-"# lks-crypto-training" 
+# lks-crypto-training
